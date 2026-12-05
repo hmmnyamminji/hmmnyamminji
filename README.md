@@ -14,7 +14,7 @@
 - 사용 기술: Python, FastAPI, YOLO, Flutter
 - [school-bus-safety 보기](https://github.com/hmmnyamminji/school-bus-safety)
 
-## 서울 지하철 승객 수 예측
+## 서울 지하철 승객 수 예측 서비스
 2026.06~08, 5명 팀 프로젝트
 
 공공데이터와 날씨·공휴일·상권 데이터로 2호선 주요 10개 역의 시간대별 승객 수를 예측하는 웹 서비스입니다.
