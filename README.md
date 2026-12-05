@@ -27,5 +27,5 @@
 - [python](https://github.com/hmmnyamminji/python): 파이썬 기초, 데이터 전처리, 머신러닝, 웹 데이터 수집
 - [DL](https://github.com/hmmnyamminji/DL): 딥러닝 23일 실습 (CNN, YOLO, 트랜스포머, RAG, 에이전트)
 
-## 연락
-[이력서에 적은 이메일]
+## 이메일
+gimm00999@gmail.com
